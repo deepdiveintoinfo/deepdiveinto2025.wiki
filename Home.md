@@ -33,7 +33,7 @@ Contributing is simple! Follow these steps:
    Browse the transcriptions and analyses of specific sections. These are available in the repository under the `src/lib/data/project2025` folder.
 
 3. **Submit Edits**  
-   If you find a typo, missing context, or have ideas to improve a chapter, submit a **Pull Request** to the GitHub repository.
+   If you find a typo, missing context, or have ideas to improve a chapter, create a [Github Issue](https://github.com/deepdiveinto2025/deepdiveinto2025/issues) explaining what to change.
 
 4. **Tag and Categorize**  
    Help us identify key terms and themes. These will enrich the [Glossary of Terms](#glossary-of-terms).
