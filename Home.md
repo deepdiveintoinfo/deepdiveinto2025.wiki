@@ -27,7 +27,7 @@ Our goal is to provide a **neutral, transparent analysis** of the document to he
 Contributing is simple! Follow these steps:
 
 1. **Join the Conversation**  
-   Visit the [GitHub Discussions](https://github.com/your-repo/discussions) page to share insights, ask questions, or suggest changes.
+   Visit the [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions) page to share insights, ask questions, or suggest changes.
 
 2. **Review Content**  
    Browse the transcriptions and analyses of specific sections. These are available in the repository under the `src/lib/data/project2025` folder.
@@ -43,7 +43,7 @@ Contributing is simple! Follow these steps:
 ## 🏷️ **Glossary of Terms**
 Visit the [Glossary of Terms](https://github.com/your-repo/wiki/Glossary) for definitions and context about terms frequently used in the document.
 
-If you encounter unfamiliar terms in Project 2025, check this glossary first. If a term is missing, you can suggest it through a [GitHub Discussion](https://github.com/your-repo/discussions).
+If you encounter unfamiliar terms in Project 2025, check this glossary first. If a term is missing, you can suggest it through a [GitHub Discussion](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
 
 ---
 
@@ -51,9 +51,9 @@ If you encounter unfamiliar terms in Project 2025, check this glossary first. If
 ### Project Milestones
 | **Section**                          | **Status**               | **Chapters Complete**   |
 |--------------------------------------|--------------------------|-------------------------|
-| Taking the Reins of Government       | 🔄 In Progress           | 3/10                   |
-| The Common Defense                   | ✅ Complete              | 9/9                    |
-| The General Welfare                  | 🔄 In Progress           | 8/11                   |
+| Taking the Reins of Government       | 🔄 In Progress           | 0/3                    |
+| The Common Defense                   | ⏳ Starting Soon         | 0/6                    |
+| The General Welfare                  | ⏳ Starting Soon         | 0/11                   |
 | The Economy                          | ⏳ Starting Soon         | 0/6                    |
 | Independent Regulatory Agencies      | ⏳ Starting Soon         | 0/4                    |
 
