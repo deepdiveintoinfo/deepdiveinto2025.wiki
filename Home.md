@@ -73,7 +73,7 @@ Basic Markdown editing skills are helpful, but GitHub’s web interface makes it
 
 ## 🚀 **Next Steps**
 1. Explore the [Glossary of Terms](https://github.com/your-repo/wiki/Glossary).
-2. Dive into ongoing discussions on [GitHub Discussions](https://github.com/your-repo/discussions).
-3. Review and edit content directly in the [repository](https://github.com/your-repo).
+2. Dive into ongoing discussions on [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
+3. Review and edit content directly in the [repository](https://github.com/deepdiveinto2025/deepdiveinto2025).
 
 Together, we can build a thorough, accessible, and unbiased analysis of Project 2025. Thank you for your contribution!
