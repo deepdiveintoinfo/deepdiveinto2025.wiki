@@ -10,10 +10,10 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
 
 2. **Explore the Content**
    - Familiarize yourself with the project's structure, sections, and chapters.
-   - Review [existing content](./%F0%9F%93%96-Glossary-of-Terms:-Content#-types-of-analysis) or browse [ongoing discussions](https://github.com/your-repo/discussions).
+   - Review [existing content](./%F0%9F%93%96-Glossary-of-Terms:-Content) or browse [ongoing discussions](https://github.com/your-repo/discussions).
 
 3. **Join the Conversation**
-   - Use [GitHub Discussions](https://github.com/your-repo/discussions) to share insights or raise questions.
+   - Use [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025) to share insights or raise questions.
    - Suggest edits or ideas directly in discussion threads.
 
 ---
@@ -26,7 +26,7 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
 
 ### 2. **Participate in Analysis**
    - Contribute to discussions around specific chapters or sections.
-   - Use methods from our [Types of Analysis](./Glossary-of-Terms#types-of-analysis) to frame your feedback.
+   - Use methods from our [Types of Analysis](./%F0%9F%93%96-Glossary-of-Terms:-Content#-types-of-analysis) to frame your feedback.
    - Suggest additional perspectives or examples to enrich analyses.
 
 ### 3. **Fact-Check and Verify**
@@ -34,7 +34,7 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
    - Suggest reliable sources to back up or challenge statements.
 
 ### 4. **Add Glossary Terms**
-   - Propose new terms for our [Glossary of Terms](./Glossary-of-Terms) or suggest refinements for existing definitions.
+   - Propose new terms for our [Glossary of Terms](./%F0%9F%93%96-Glossary-of-Terms:-Content) or suggest refinements for existing definitions.
    - Explain concepts in simple, accessible language.
 
 ---
@@ -43,14 +43,14 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
 
 - **PDF Viewer**: [Project 2025 Full Document](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf)
 - **Readability Testing**: Use [Readable](https://readable.com/readability/cefr-test/) to check CEFR levels.
-- **Discussion Forum**: [GitHub Discussions](https://github.com/your-repo/discussions).
+- **Discussion Forum**: [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
 
 ---
 
 ## ✅ **How to Suggest Changes**
 
 1. **Find the Relevant Discussion**
-   - Navigate to the chapter, section, or topic you're interested in via [GitHub Discussions](https://github.com/your-repo/discussions).
+   - Navigate to the chapter, section, or topic you're interested in via [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
 
 2. **Post Your Suggestions**
    - Clearly explain your proposed edits, additions, or questions in the relevant thread.
