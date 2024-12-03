@@ -19,12 +19,12 @@ Evaluates how a policy or proposal aligns with existing laws, frameworks, or nor
 - **Purpose:** To assess feasibility, legality, and alignment with democratic principles.  
 - **Example:** "Would this proposal conflict with constitutional principles?"
 
-### 4. **Comparative Analysis**  
+### 4. **[Comparative Analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf)**  
 Compares the proposals to similar policies or governance structures in other administrations, countries, or historical contexts.  
 - **Purpose:** To understand the uniqueness or similarities of the proposals.  
 - **Example:** "How does this proposal compare to prior efforts to reform federal agencies?"
 
-### 5. **Accessibility Analysis**  
+### 5. **[Accessibility Analysis](https://litinfocus.com/5-accurate-methods-for-measuring-text-readability/?utm_source=chatgpt.com)**[*](https://readabilityformulas.com/science-behind-reading-levels/)  
 Assesses the readability and accessibility of the content for a general audience.  
 - **Purpose:** To ensure the material is understandable and inclusive.  
 - **Example:** "Does this section use overly complex language that limits its accessibility?"
@@ -46,16 +46,22 @@ Focuses on the language, tone, and framing of the proposals.
 
 ---
 
-## 🛠️ Content Stages  
+## 🛠️ Content Stages
 
-### 1. **Transcription**  
-Initial stage where the document is typed or digitized for further review.  
+### 1. **Undone**
+If anything at all, only basic metadata or filler is available for the piece of content.
+
+### 2. **Transcription**  
+The chapter, section, or piece of content is digitized from its equivalent in [the pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) for further review.  
 
 ### 2. **Analysis**  
-Detailed examination of the content using one or more of the methods above.  
+Detailed examination of the content using the methods above.  
 
 ### 3. **Verification**  
 Final review to ensure the content is accurate, well-researched, and free from errors or bias.
+
+### 4. **Complete**
+The analysis is complete and represents our best understanding of the content.
 
 ---
 
