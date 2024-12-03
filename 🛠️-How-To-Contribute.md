@@ -1,5 +1,3 @@
-# 🛠️ How To Contribute
-
 Thank you for your interest in contributing to our analysis of **Project 2025**! This guide explains how you can participate in discussions, suggest edits, and contribute ideas to enhance our collective understanding of the project.
 
 ---
