@@ -10,7 +10,7 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
 
 2. **Explore the Content**
    - Familiarize yourself with the project's structure, sections, and chapters.
-   - Review [existing content](./Glossary-of-Terms) or browse [ongoing discussions](https://github.com/your-repo/discussions).
+   - Review [existing content](./%F0%9F%93%96-Glossary-of-Terms:-Content#-types-of-analysis) or browse [ongoing discussions](https://github.com/your-repo/discussions).
 
 3. **Join the Conversation**
    - Use [GitHub Discussions](https://github.com/your-repo/discussions) to share insights or raise questions.
