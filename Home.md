@@ -60,13 +60,13 @@ If you encounter unfamiliar terms in Project 2025, check this glossary first. If
 ---
 
 ## 🙋‍♀️ **Frequently Asked Questions (FAQ)**
-### 1. How do I start contributing?
+### How do I start contributing?
 Start by reading the relevant chapters in the repository and joining the discussion on [GitHub Discussions](https://github.com/your-repo/discussions).
 
-### 2. Can I contribute without technical skills?
+### Can I contribute without technical skills?
 Absolutely! Use this wiki to share ideas, ask questions, and collaborate with others.
 
-### 3. What tools should I use?
+### What tools should I use?
 Basic Markdown editing skills are helpful, but GitHub’s web interface makes it easy to contribute without installing additional tools.
 
 ---
