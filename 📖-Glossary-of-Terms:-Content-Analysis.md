@@ -1,5 +1,3 @@
-# 📖 Glossary of Terms: Content Analysis  
-
 This glossary provides definitions and explanations of key terms related to the analysis and breakdown of **Project 2025**. These terms help ensure consistency and clarity when discussing the project and its content.
 
 ---
