@@ -6,7 +6,7 @@ This glossary provides definitions and explanations of key terms related to the 
 
 ## 🧐 Types of Analysis  
 
-### 1. **Critical Analysis**  
+### 1. **[Critical Analysis](https://www.indeed.com/career-advice/career-development/how-to-write-a-critical-analysis)**  
 Examines the content with a focus on potential risks, assumptions, and implications.  
 - **Purpose:** To highlight areas where the proposals might impact governance, democracy, or societal norms.  
 - **Example:** "Does this proposal centralize too much power in one branch of government?"
