@@ -11,12 +11,12 @@ Examines the content with a focus on potential risks, assumptions, and implicati
 - **Purpose:** To highlight areas where the proposals might impact governance, democracy, or societal norms.  
 - **Example:** "Does this proposal centralize too much power in one branch of government?"
 
-### 2. **Risk Analysis**  
+### 2. **[Risk Analysis](https://library.fiveable.me/key-terms/public-policy-analysis/risk-assessment?utm_source=chatgpt.com)**  
 Identifies potential risks or negative consequences of the proposals.  
 - **Purpose:** To foresee unintended consequences or vulnerabilities.  
 - **Example:** "Could this policy weaken environmental protections?"
 
-### 3. **Policy Analysis**  
+### 3. **[Policy Analysis](https://ccnpps-ncchpp.ca/analyzing-public-policies/)**  
 Evaluates how a policy or proposal aligns with existing laws, frameworks, or norms.  
 - **Purpose:** To assess feasibility, legality, and alignment with democratic principles.  
 - **Example:** "Would this proposal conflict with constitutional principles?"
