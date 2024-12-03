@@ -52,7 +52,7 @@ Focuses on the language, tone, and framing of the proposals.
 If anything at all, only basic metadata or filler is available for the piece of content.
 
 ### 2. 🖋️ **Transcription**  
-The chapter, section, or piece of content being digitized from its[pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) equivalent.  
+The chapter, section, or piece of content being digitized from its [pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) equivalent.  
 
 ### 2. 🧠 **Analysis**  
 Detailed examination of the content using the methods above.  
