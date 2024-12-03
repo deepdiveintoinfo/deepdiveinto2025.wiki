@@ -46,7 +46,7 @@ When contributing new content, please ensure it follows these standards:
 
 ---
 
-## 🛠️ **How to Format Contributions**
+## 📜 **How to Format Contributions**
 
 ### 1. **Headers and Subheaders**
 - Use `#` for the title and `##` for subheaders.
