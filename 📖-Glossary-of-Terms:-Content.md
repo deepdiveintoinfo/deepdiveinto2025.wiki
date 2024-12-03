@@ -4,42 +4,42 @@ This glossary provides definitions and explanations of key terms related to the 
 
 ## 🧐 Types of Analysis  
 
-### 1. **[Critical Analysis](https://www.indeed.com/career-advice/career-development/how-to-write-a-critical-analysis)**  
+### **[Critical Analysis](https://www.indeed.com/career-advice/career-development/how-to-write-a-critical-analysis)**  
 Examines the content with a focus on potential risks, assumptions, and implications.  
 - **Purpose:** To highlight areas where the proposals might impact governance, democracy, or societal norms.  
 - **Example:** "Does this proposal centralize too much power in one branch of government?"
 
-### 2. **[Risk Analysis](https://library.fiveable.me/key-terms/public-policy-analysis/risk-assessment?utm_source=chatgpt.com)**  
+### **[Risk Analysis](https://library.fiveable.me/key-terms/public-policy-analysis/risk-assessment?utm_source=chatgpt.com)**  
 Identifies potential risks or negative consequences of the proposals.  
 - **Purpose:** To foresee unintended consequences or vulnerabilities.  
 - **Example:** "Could this policy weaken environmental protections?"
 
-### 3. **[Policy Analysis](https://ccnpps-ncchpp.ca/analyzing-public-policies/)**  
+### **[Policy Analysis](https://ccnpps-ncchpp.ca/analyzing-public-policies/)**  
 Evaluates how a policy or proposal aligns with existing laws, frameworks, or norms.  
 - **Purpose:** To assess feasibility, legality, and alignment with democratic principles.  
 - **Example:** "Would this proposal conflict with constitutional principles?"
 
-### 4. **[Comparative Analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf)**  
+### **[Comparative Analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf)**  
 Compares the proposals to similar policies or governance structures in other administrations, countries, or historical contexts.  
 - **Purpose:** To understand the uniqueness or similarities of the proposals.  
 - **Example:** "How does this proposal compare to prior efforts to reform federal agencies?"
 
-### 5. **[Accessibility Analysis](https://litinfocus.com/5-accurate-methods-for-measuring-text-readability/?utm_source=chatgpt.com)**[*](https://readabilityformulas.com/science-behind-reading-levels/)  
+### **[Accessibility Analysis](https://litinfocus.com/5-accurate-methods-for-measuring-text-readability/?utm_source=chatgpt.com)**[*](https://readabilityformulas.com/science-behind-reading-levels/)  
 Assesses the readability and accessibility of the content for a general audience.  
 - **Purpose:** To ensure the material is understandable and inclusive.  
 - **Example:** "Does this section use overly complex language that limits its accessibility?"
 
-### 6. **[Stakeholder Analysis](https://www.indeed.com/career-advice/career-development/types-of-stakeholder-analysis?utm_source=chatgpt.com)**  
+### **[Stakeholder Analysis](https://www.indeed.com/career-advice/career-development/types-of-stakeholder-analysis?utm_source=chatgpt.com)**  
 Identifies the groups or individuals who would benefit from or be impacted by the proposals.  
 - **Purpose:** To evaluate equity and fairness.  
 - **Example:** "Who benefits most from this proposal, and who might be harmed?"
 
-### 7. **Readability Analysis (CEFR)**  
+### **Readability Analysis (CEFR)**  
 Measures the document’s complexity using the [**Common European Framework of Reference for Languages (CEFR)**](https://readable.com/readability/cefr-test/?utm_source=chatgpt.com).  
 - **Purpose:** To ensure content aligns with B1–B2 readability standards, making it accessible to the average reader.  
 - **Example:** "Is this section at a B1 readability level for clarity?"
 
-### 8. **[Linguistic Analysis](https://web.stanford.edu/~jurafsky/pubs/neutrality.pdf)**
+### **[Linguistic Analysis](https://web.stanford.edu/~jurafsky/pubs/neutrality.pdf)**
 Focuses on the language, tone, and framing of the proposals.  
 - **Purpose:** To identify biases, persuasive techniques, or ideological framing.  
 - **Example:** "Does the language suggest a particular bias or agenda?"
