@@ -29,17 +29,17 @@ Assesses the readability and accessibility of the content for a general audience
 - **Purpose:** To ensure the material is understandable and inclusive.  
 - **Example:** "Does this section use overly complex language that limits its accessibility?"
 
-### 6. **Stakeholder Analysis**  
+### 6. **[Stakeholder Analysis](https://www.indeed.com/career-advice/career-development/types-of-stakeholder-analysis?utm_source=chatgpt.com)**  
 Identifies the groups or individuals who would benefit from or be impacted by the proposals.  
 - **Purpose:** To evaluate equity and fairness.  
 - **Example:** "Who benefits most from this proposal, and who might be harmed?"
 
 ### 7. **Readability Analysis (CEFR)**  
-Measures the document’s complexity using the **Common European Framework of Reference for Languages (CEFR)**.  
+Measures the document’s complexity using the [**Common European Framework of Reference for Languages (CEFR)**](https://readable.com/readability/cefr-test/?utm_source=chatgpt.com).  
 - **Purpose:** To ensure content aligns with B1–B2 readability standards, making it accessible to the average reader.  
 - **Example:** "Is this section at a B1 readability level for clarity?"
 
-### 8. **Linguistic Analysis**  
+### 8. **[Linguistic Analysis](https://web.stanford.edu/~jurafsky/pubs/neutrality.pdf)**
 Focuses on the language, tone, and framing of the proposals.  
 - **Purpose:** To identify biases, persuasive techniques, or ideological framing.  
 - **Example:** "Does the language suggest a particular bias or agenda?"
