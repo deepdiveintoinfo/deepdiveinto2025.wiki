@@ -7,7 +7,7 @@ This wiki serves as the hub for **content contributors** to collaborate on the a
 ## 📌 **Quick Links**
 - [What is Project 2025?](#what-is-project-2025)
 - [How to Contribute](#how-to-contribute)
-- [Glossary of Terms](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content-Analysis)
+- [Glossary of Terms](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content)
 - [Status Overview](#status-overview)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 
@@ -41,7 +41,7 @@ Contributing is simple! Follow these steps:
 ---
 
 ## 🏷️ **Glossary of Terms**
-Visit the [Glossary of Terms](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content-Analysis) for definitions and context about terms frequently used in the document.
+Visit the [Glossary of Terms](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content) for definitions and context about terms frequently used in the document.
 
 If you encounter unfamiliar terms in Project 2025, check this glossary first. If a term is missing, you can suggest it through a [GitHub Discussion](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
 
@@ -72,7 +72,7 @@ Basic Markdown editing skills are helpful, but GitHub’s web interface makes it
 ---
 
 ## 🚀 **Next Steps**
-1. Explore the [Glossary of Terms](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content-Analysis).
+1. Explore the [Glossary of Terms for Content](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%93%96-Glossary-of-Terms:-Content).
 2. Dive into ongoing discussions on [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions).
 3. Review and edit content directly in the [repository](https://github.com/deepdiveinto2025/deepdiveinto2025).
 
