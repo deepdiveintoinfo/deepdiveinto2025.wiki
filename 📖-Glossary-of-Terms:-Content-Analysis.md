@@ -48,26 +48,26 @@ Focuses on the language, tone, and framing of the proposals.
 
 ## 🛠️ Content Stages
 
-### 1. **Undone**
+### 1. 📂 **Undone**
 If anything at all, only basic metadata or filler is available for the piece of content.
 
-### 2. **Transcription**  
-The chapter, section, or piece of content is digitized from its equivalent in [the pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) for further review.  
+### 2. 🖋️ **Transcription**  
+The chapter, section, or piece of content being digitized from its[pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) equivalent.  
 
-### 2. **Analysis**  
+### 2. 🧠 **Analysis**  
 Detailed examination of the content using the methods above.  
 
-### 3. **Verification**  
+### 3. 🔍 **Verification**  
 Final review to ensure the content is accurate, well-researched, and free from errors or bias.
 
-### 4. **Complete**
+### 4. ✅ **Complete**
 The analysis is complete and represents our best understanding of the content.
 
 ---
 
 ## 🌟 Writing Guidelines  
 
-- **Aim for B1–B2 Readability:** Content should be accessible to the average reader, balancing clarity and depth.  
+- **Aim for [B1–B2 Readability](https://readable.com/readability/cefr-test/):** Content should be accessible to the average reader, balancing clarity and depth.  
 - **Be Neutral:** Avoid unnecessary bias in descriptions or analyses.  
 - **Context Matters:** Provide sufficient background to help readers understand complex topics.  
 
