@@ -1,7 +1,5 @@
 This page explains the lifecycle of content in our **Project 2025** analysis. Each piece of content (chapter, section, or glossary entry) goes through several stages before being considered complete. Understanding these stages will help you contribute effectively and follow the project's progress.
 
----
-
 ## 📂 **1. Undone**
 - **Definition**: The content is either nonexistent or only contains placeholder metadata.
 - **Examples**:  
@@ -11,8 +9,6 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 ### 🔧 **How You Can Contribute**  
 - Add basic information, such as metadata, titles, or placeholder summaries.
 - Suggest priorities for transcription or analysis.
-
----
 
 ## 🖋️ **2. Transcription**
 - **Definition**: The content has been digitized from the original [Project 2025 PDF](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) but has not yet been analyzed.
@@ -24,8 +20,6 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 - Review the transcription for accuracy.
 - Flag unclear or incomplete sections for further refinement.
 
----
-
 ## 🧠 **3. Analysis**
 - **Definition**: The content has undergone a detailed examination using methods from the [Types of Analysis](./Glossary-of-Terms#types-of-analysis).  
 - **Purpose**: To critically evaluate the proposals, identify risks, and frame the context.
@@ -35,8 +29,6 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 ### 🔧 **How You Can Contribute**  
 - Add insights using one or more types of analysis (e.g., Critical, Policy, or Stakeholder Analysis).
 - Propose revisions to existing analyses to make them more robust or balanced.
-
----
 
 ## 🔍 **4. Verification**
 - **Definition**: The content has been fact-checked and reviewed for accuracy, neutrality, and completeness.
@@ -48,8 +40,6 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 - Fact-check statements and verify source citations.
 - Suggest edits to improve clarity, readability, or neutrality.
 
----
-
 ## ✅ **5. Complete**
 - **Definition**: The content is fully analyzed, verified, and polished.
 - **Purpose**: To serve as a definitive resource for understanding and critiquing **Project 2025**.
@@ -60,14 +50,10 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 - Suggest final polish edits, such as improving sentence flow or visual formatting.
 - Propose additional perspectives to make the analysis even more comprehensive.
 
----
-
 ## 📈 **Tracking Progress**
 Each stage builds upon the previous one, and contributors can track the status of content on the repository. Progress is often visualized in the form of:
 - **Status Indicators**: Tags such as `Undone`, `Transcription`, `Analysis`, `Verification`, or `Complete`.  
 - **Progress Bars**: To show the proportion of sections and chapters in each stage.
-
----
 
 ## 🛠️ **Need Help?**
 If you're unsure about where to begin or how to contribute to a specific stage, reach out to:
