@@ -36,7 +36,7 @@ This page outlines the editorial standards and principles guiding the analysis, 
    - Avoid using speculative language unless clearly identified as such.
 
 ### 2. **Consistency**
-   - Follow the [Style Guide](./Style-Guide) for formatting, tone, and terminology.
+   - Follow the [Style Guide](./✏️-Style-Guide) for formatting, tone, and terminology.
    - Ensure summaries, taglines, and descriptions align with the larger analysis.
 
 ### 3. **Accuracy**
