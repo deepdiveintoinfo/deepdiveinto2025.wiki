@@ -23,7 +23,7 @@ This page outlines the editorial standards and principles guiding the analysis, 
    - Critical does not mean negative—analysis should be fair and balanced.
 
 5. **Transparency**
-   - Editorial decisions and updates should be documented in the [Change Log](./Change-Log).
+   - Editorial decisions and updates should be documented in the [Change Log](./🔄-Change-Log).
    - Contributors should disclose potential biases or conflicts of interest.
 
 ---
@@ -57,7 +57,7 @@ This page outlines the editorial standards and principles guiding the analysis, 
 
 ### 2. **Ongoing Updates**
    - Content may be updated to reflect new information, correct errors, or improve clarity.
-   - All changes should be logged in the [Change Log](./Change-Log) for transparency.
+   - All changes should be logged in the [Change Log](./🔄-Change-Log) for transparency.
 
 ### 3. **Community Contributions**
    - Suggestions from the community are welcome and can be made via GitHub Discussions.
