@@ -53,12 +53,9 @@ This page explains the different ways we summarize the content of **Project 2025
   
 ## 🔍 **Analysis**
 
-- **Definition**: A rigorous critique that uses one or more analytical frameworks (e.g., critical, risk, or policy analysis) to dissect the content.
+- **Definition**: A rigorous critique that uses one or more [analytical frameworks](./📖-Glossary-of-Terms:-Content#-types-of-analysis) (e.g., critical, risk, or policy analysis) to dissect the content.
 - **Purpose**: To expose underlying assumptions, biases, risks, and power dynamics embedded in the proposals.
 - **Length**: Variable, depending on the depth of critique.
-- **Example**:  
-  - *Chapter 1 (The White House Office)*:  
-    "The chapter’s emphasis on loyalty and streamlined decision-making reveals a broader attempt to centralize executive power at the expense of accountability. A risk analysis highlights potential vulnerabilities, such as the marginalization of independent advisors and overreliance on ideological alignment. Comparative analysis with past administrations shows parallels to historical power grabs, raising concerns about the democratic implications of these proposals."
 
 ## ❓ **FAQ (Frequently Asked Questions)**
 
