@@ -29,6 +29,10 @@ The goal of critical analysis is to uncover areas where proposals or policies mi
 
 Critical analysis empowers readers to go beyond surface-level understanding, providing a thoughtful examination of the content that can guide informed discussions and decisions.
 
+## Resources
+
+- [How to Write A Critical Analysis](https://www.indeed.com/career-advice/career-development/how-to-write-a-critical-analysis) Indeed.com
+
 ## **Related Pages**
 - [Risk Analysis](./🔍-Risk-Analysis)
 - [Policy Analysis](./🔍-Policy-Analysis)
