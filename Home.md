@@ -3,11 +3,11 @@
 This wiki serves as the hub for **content contributors** to collaborate on the analysis, transcription, and editing of the Project 2025 document. Whether you're an expert, researcher, or simply interested in contributing to this project, this page will guide you through how to get started.
 
 ## 📌 **Quick Links**
-- [What is Project 2025?](#📝-what-is-project-2025)
-- [How to Contribute](#💡-how-to-contribute)
+- [What is Project 2025?](#-what-is-project-2025)
+- [How to Contribute](#-how-to-contribute)
 - [Glossary of Terms](./%F0%9F%93%96-Glossary-of-Terms:-Content)
-- [Status Overview](#status-overview)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
+- [Status Overview](#-status-overview)
+- [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 
 
 ## 📝 **What is Project 2025?**
