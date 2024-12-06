@@ -43,17 +43,14 @@ This page explains the different ways we summarize the content of **Project 2025
 - **Purpose**: To serve as a modular, navigable format for presenting key insights and critical details.
 - **Length**: Variable, depending on the number of sections included.
 - **Sections Within an Overview**:  
-  - **Summary**: A concise recap of the content.  
+  - **Concerning Points**: Highlight the most problematic implications or messaging.
+  - **Critical Summary**: A concise recap of the content.
+  - **Key Themes and Concerns**: Describe the themes used and the meaning of the chapter.
+  - **FAQs**: A few Frequently Asked Questions
   - **Key Quotes**: Highlighted statements or passages from the content.  
-  - **Critical Highlights**: Specific points of interest, such as risks, implications, or controversial ideas.  
-  - **External References**: Links or sources that provide additional context or support.  
 - **Example**:  
-  - *Chapter 1 (The White House Office)* Overview could include:  
-    - Summary: (See above.)  
-    - Key Quotes: "This proposal ensures the President's vision is executed with absolute loyalty."  
-    - Critical Highlights: "Potential for marginalizing dissenting voices."  
-    - External References: A link to a historical analysis of centralized executive power.
-
+  - *Chapter 1 (The White House Office)*: See [the chapter's overview page](https://deepdiveinto2025.github.io/deepdiveinto2025/#/project2025/taking-the-reins-of-government/white-house-office).
+  
 ## 🔍 **Analysis**
 
 - **Definition**: A rigorous critique that uses one or more analytical frameworks (e.g., critical, risk, or policy analysis) to dissect the content.
