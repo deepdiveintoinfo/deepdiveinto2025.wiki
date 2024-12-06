@@ -8,11 +8,11 @@ When considering readability, the CEFR levels can help determine the complexity 
 
 | **Level** | **Description**          | **Readability (Approximate)**                               | **Pseudonym**   |
 |-----------|--------------------------|------------------------------------------------------------|-----------------|
-| **A1**    | Basic                   | Simple phrases and sentences; suitable for beginners.      | **Basic**       |
-| **A2**    | Elementary              | Short texts with familiar topics and vocabulary.           | **Simple**      |
-| **B1**    | Intermediate            | Clear, straightforward text with everyday vocabulary.      | **Clear**       |
-| **B2**    | Upper-Intermediate      | Detailed text with more abstract topics; slightly more advanced vocabulary. | **Detailed**     |
-| **C1**    | Advanced                | Structured, nuanced text with specialized vocabulary.       | **Specialized** |
+| **A1**    | Basic                   | Simple phrases and sentences; suitable for beginners.      | **Rudimentary**       |
+| **A2**    | Elementary              | Short texts with familiar topics and vocabulary.           | **Basic**      |
+| **B1**    | Intermediate            | Clear, straightforward text with everyday vocabulary.      | **Simple**       |
+| **B2**    | Upper-Intermediate      | Detailed text with more abstract topics; slightly more advanced vocabulary. | **Clear**     |
+| **C1**    | Advanced                | Structured, nuanced text with specialized vocabulary.       | **Detailed** |
 | **C2**    | Proficient              | Highly advanced, academic or technical content.            | **Expert**      |
 
 ## Readability in Context: Project 2025
