@@ -67,7 +67,7 @@ The analysis is complete and represents our best understanding of the content.
 
 ## 🌟 Writing Guidelines  
 
-- **Aim for [B1–B2 Readability](https://readable.com/readability/cefr-test/):** Content should be accessible to the average reader, balancing clarity and depth.  
+- **Aim for [B1–B2 Readability](./👀-CEFR-Levels-and-Readability):** Content should be accessible to the average reader, balancing clarity and depth.  
 - **Be Neutral:** Avoid unnecessary bias in descriptions or analyses.  
 - **Context Matters:** Provide sufficient background to help readers understand complex topics.  
 
