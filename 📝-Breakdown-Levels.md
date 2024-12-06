@@ -23,7 +23,7 @@ This page explains the different ways we summarize the content of **Project 2025
 
 ---
 
-## 📋 **Description**
+## 📋 **Pitch**
 
 - **Definition**: A brief paragraph that contextualizes the content while hinting at its broader implications.
 - **Purpose**: To provide a snapshot of key ideas, making clear the potential stakes or controversies involved.
@@ -34,7 +34,7 @@ This page explains the different ways we summarize the content of **Project 2025
 
 ---
 
-## 📖 **Summary**
+## 📖 **Treatment**
 
 - **Definition**: A detailed text overview of the content, outlining its key proposals, intended impacts, and areas of concern.
 - **Purpose**: To present a balanced yet watchdog-style examination of the content, helping readers grasp the full scope of its implications.
