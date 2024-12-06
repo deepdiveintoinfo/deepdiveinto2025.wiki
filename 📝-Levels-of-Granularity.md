@@ -1,4 +1,4 @@
-This page [outlines](./CEFR-Levels-and-Readability) the different levels of granularity we use to dissect and explain the content within **Project 2025**. Each level serves a distinct purpose, from quick, surface-level summaries to detailed, critical examinations. These layers help ensure accessibility while exposing underlying implications, biases, and assumptions.
+This page [outlines](./👀-CEFR-Levels-and-Readability) the different levels of granularity we use to dissect and explain the content within **Project 2025**. Each level serves a distinct purpose, from quick, surface-level summaries to detailed, critical examinations. These layers help ensure accessibility while exposing underlying implications, biases, and assumptions.
 
 ---
 
