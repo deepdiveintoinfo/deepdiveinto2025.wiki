@@ -1,5 +1,3 @@
-# 🔍 Comparative Analysis
-
 ## **What is Comparative Analysis?**
 Comparative analysis examines how a proposal compares to similar policies, governance structures, or historical contexts. This analysis identifies patterns, precedents, and unique characteristics by placing the content within a broader framework.
 
