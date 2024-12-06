@@ -2,7 +2,7 @@
 
 The **Common European Framework of Reference for Languages (CEFR)** is a standardized system that describes language proficiency across six levels, from beginner (A1) to proficient (C2). These levels are widely used in language education and readability assessments.
 
-When considering readability, the CEFR levels can help determine the complexity of a text. In the United States, most adults read at a **B1 to B2 level**, which corresponds to intermediate language proficiency. This understanding is critical when writing for a general audience or assessing the accessibility of content.
+When considering readability, the CEFR levels can help determine the complexity of a text. In the United States, [most adults read at a **B1 to B2 level**](https://www.oecd.org/skills/piaac/), which corresponds to intermediate language proficiency. This understanding is critical when writing for a general audience or assessing the accessibility of content.
 
 ## CEFR Levels and Their Descriptions
 
@@ -14,10 +14,6 @@ When considering readability, the CEFR levels can help determine the complexity 
 | **B2**    | Upper-Intermediate      | Detailed text with more abstract topics; slightly more advanced vocabulary. | **Detailed**     |
 | **C1**    | Advanced                | Structured, nuanced text with specialized vocabulary.       | **Specialized** |
 | **C2**    | Proficient              | Highly advanced, academic or technical content.            | **Expert**      |
-
-## CEFR and American Readability Levels
-
-[Studies suggest](https://www.oecd.org/skills/piaac/) that **most Americans read at a B1 to B2 level**, which is intermediate to upper-intermediate in CEFR terms. Texts written at these levels are clear and accessible to the majority of the population, focusing on familiar vocabulary and straightforward sentence structures.
 
 ## Readability in Context: Project 2025
 
