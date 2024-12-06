@@ -1,10 +1,4 @@
-This page outlines the different levels of granularity we use to dissect and explain the content within **Project 2025**. Each level serves a distinct purpose, from quick, surface-level summaries to detailed, critical examinations. These layers help ensure accessibility while exposing underlying implications, biases, and assumptions.
-
----
-
-## 🧐 **What Do We Mean by "Critical"?**  
-
-In this context, "critical" refers to a balanced and thoughtful approach to analysis. It’s not about being negative for its own sake but about carefully examining the content to uncover risks, assumptions, and broader implications. The goal is to encourage reflection and deeper understanding, not to criticize unfairly.
+This page explains the different ways we summarize the content of **Project 2025** for easier understanding and analysis. Each level serves a distinct purpose. From quick, surface-level summaries to detailed, critical examinations, these layers help ensure accessibility while exposing underlying implications, biases, and assumptions.
 
 ---
 
