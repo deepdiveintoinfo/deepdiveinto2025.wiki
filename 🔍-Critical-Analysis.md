@@ -37,4 +37,4 @@ Critical analysis empowers readers to go beyond surface-level understanding, pro
 
 ---
 
-Ready to explore another type of analysis? Check out the [Risk Analysis](./Risk-Analysis) page.
+Ready to explore another type of analysis? Check out the [Risk Analysis](./🔍-Risk-Analysis) page.
