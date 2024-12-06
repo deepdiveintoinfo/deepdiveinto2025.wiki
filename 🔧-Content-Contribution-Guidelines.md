@@ -5,7 +5,7 @@ Thank you for contributing to our analysis of **Project 2025**! These guidelines
 ## ✍️ **Writing Guidelines**
 
 ### 1. **Clarity and Readability**
-- **Target Readability Level**: Write content at a B1–B2 level on the [CEFR scale](https://readable.com/readability/cefr-test/).  
+- **Target Readability Level**: Write content at a B1–B2 level on the [CEFR scale](./👀-CEFR-Levels-and-Readability).  
   - Use simple sentence structures and avoid unnecessary jargon.
   - Explain complex terms or concepts clearly.  
 
