@@ -29,6 +29,11 @@ The goal of risk analysis is to foresee unintended consequences, assess potentia
 
 ## **Why Risk Analysis Matters**
 Risk analysis is essential for anticipating unintended consequences before they happen. By examining vulnerabilities in proposals, we can foster accountability, improve decision-making, and better prepare for potential impacts.
+
+## Resources
+
+- [Risk Assessment](https://library.fiveable.me/key-terms/introduction-to-public-policy/risk-assessment) fiveable.me
+
 ## **Related Pages**
 - [Critical Analysis](./🔍-Critical-Analysis)
 - [Policy Analysis](./🔍-Policy-Analysis)
