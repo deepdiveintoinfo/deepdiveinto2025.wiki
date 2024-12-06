@@ -2,8 +2,6 @@
 
 This wiki serves as the hub for **content contributors** to collaborate on the analysis, transcription, and editing of the Project 2025 document. Whether you're an expert, researcher, or simply interested in contributing to this project, this page will guide you through how to get started.
 
----
-
 ## 📌 **Quick Links**
 - [What is Project 2025?](#what-is-project-2025)
 - [How to Contribute](#how-to-contribute)
@@ -11,7 +9,6 @@ This wiki serves as the hub for **content contributors** to collaborate on the a
 - [Status Overview](#status-overview)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 
----
 
 ## 📝 **What is Project 2025?**
 Project 2025 outlines proposals for significant structural changes to the U.S. government. These reforms span topics like:
@@ -19,9 +16,11 @@ Project 2025 outlines proposals for significant structural changes to the U.S. g
 - Restructuring federal agencies
 - Realigning regulations and oversight
 
-Our goal is to provide a **neutral, transparent analysis** of the document to help the public better understand its potential impacts.
+Our goal is to provide a critically **neutral and transparent analysis** of the document to help the public better understand its potential impacts.
 
----
+## 🧐 **What Do We Mean by "Critical"?**  
+
+In this context, "critical" refers to a balanced and thoughtful approach to analysis. It’s not about being negative for its own sake but about carefully examining the content to uncover risks, assumptions, and broader implications. The goal is to encourage reflection and deeper understanding, not to criticize unfairly.
 
 ## 💡 **How to Contribute**
 Contributing is simple! Follow these steps:
