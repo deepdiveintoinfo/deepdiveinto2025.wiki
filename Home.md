@@ -37,6 +37,8 @@ Contributing is simple! Follow these steps:
 4. **Tag and Categorize**  
    Help us identify key terms and themes. These will enrich the [Glossary of Terms](#glossary-of-terms).
 
+See our [🛠 How to Contribute](./🛠%EF%B8%8F-How-To-Contribute) page for more ways to join in.
+
 ---
 
 ## 🏷️ **Glossary of Terms**
