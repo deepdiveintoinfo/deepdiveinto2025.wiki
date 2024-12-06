@@ -27,16 +27,12 @@ The goal of critical analysis is to uncover areas where proposals or policies mi
 3. **Document Your Findings**: Write your observations and insights clearly, citing specific passages when possible.  
 4. **Discuss**: Engage with other contributors in [GitHub Discussions](https://github.com/deepdiveinto2025/deepdiveinto2025/discussions) to compare interpretations and perspectives.
 
----
-
 Critical analysis empowers readers to go beyond surface-level understanding, providing a thoughtful examination of the content that can guide informed discussions and decisions.
 
----
-
 ## **Related Pages**
-- [Risk Analysis](./Risk-Analysis)
-- [Policy Analysis](./Policy-Analysis)
-- [Comparative Analysis](./Comparative-Analysis)
+- [Risk Analysis](./🔍-Risk-Analysis)
+- [Policy Analysis](./🔍-Policy-Analysis)
+- [Comparative Analysis](./🔍-Comparative-Analysis)
 - [Types of Analysis](./📖-Glossary-of-Terms#types-of-analysis)
 
 ---
