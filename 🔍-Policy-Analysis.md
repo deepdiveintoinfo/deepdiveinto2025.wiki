@@ -31,6 +31,9 @@ The goal of policy analysis is to determine how well a proposal fits within esta
 ## **Why Policy Analysis Matters**
 Policy analysis ensures that proposals uphold fundamental principles like transparency, equity, and legality. By critically evaluating alignment with existing systems, this analysis safeguards democratic governance and promotes informed decision-making.
 
+## **Resources**
+- [Methodologies for comparative social policy analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf) 
+
 ## **Related Pages**
 - [Critical Analysis](./🔍-Critical-Analysis)
 - [Risk Analysis](./🔍-Risk-Analysis)
