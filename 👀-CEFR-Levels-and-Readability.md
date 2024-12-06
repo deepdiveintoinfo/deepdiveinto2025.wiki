@@ -27,6 +27,6 @@ The **C1 level** aligns closely with the content found in **Project 2025**. This
 When assessing or creating content:
 1. **Know Your Audience**: Determine their average reading level. If you're writing for the general public, aim for **B1 to B2** readability.
 2. **Adapt High-Level Texts**: For advanced content like Project 2025, create summaries or simplified versions at **B1/B2** levels to reach a broader audience.
-3. **Use Tools**: Tools like Flesch-Kincaid and CEFR-aligned readability checkers can help assess the complexity of your writing.
+3. **Use Tools**: Tools like [Flesch-Kincaid](https://readable.com/readability/flesch-reading-ease-flesch-kincaid-grade-level/) and [CEFR-aligned readability checkers](https://www.cathoven.com/cefr-checker/) can help assess the complexity of your writing.
 
 This framework ensures content remains accessible while maintaining depth where necessary, balancing inclusivity with accuracy.
