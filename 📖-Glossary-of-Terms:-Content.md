@@ -34,7 +34,7 @@ Identifies the groups or individuals who would benefit from or be impacted by th
 - **Purpose:** To evaluate equity and fairness.  
 - **Example:** "Who benefits most from this proposal, and who might be harmed?"
 
-### **Readability Analysis (CEFR)**  
+### **[Readability Analysis (CEFR)](./👀-CEFR-Levels-and-Readability)**  
 Measures the document’s complexity using the [**Common European Framework of Reference for Languages (CEFR)**](https://readable.com/readability/cefr-test/?utm_source=chatgpt.com).  
 - **Purpose:** To ensure content aligns with B1–B2 readability standards, making it accessible to the average reader.  
 - **Example:** "Is this section at a B1 readability level for clarity?"
