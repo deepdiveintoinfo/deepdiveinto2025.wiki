@@ -31,6 +31,9 @@ The purpose of comparative analysis is to evaluate the uniqueness or similarity 
 ## **Why Comparative Analysis Matters**
 By contrasting proposals with historical or global examples, comparative analysis provides a clearer understanding of what makes a proposal effective, risky, or unprecedented. It contextualizes ideas within a larger narrative, empowering stakeholders to make informed evaluations.
 
+## Resources
+- [Methodologies for comparative social policy analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf)
+
 ## **Related Pages**
 - [Critical Analysis](./🔍-Critical-Analysis)
 - [Risk Analysis](./🔍-Risk-Analysis)
