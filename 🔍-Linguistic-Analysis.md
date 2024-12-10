@@ -60,4 +60,4 @@ The purpose of Linguistic Analysis is to:
 - [Comparative Analysis](./🔍-Comparative-Analysis)
 - [Types of Analysis](./📖-Glossary-of-Terms#types-of-analysis)
 
-**Ready to explore another type of analysis? Check out the [Stakeholder Analysis](./🔍-Critical-Analysis) page.**
+**Ready to explore another type of analysis? Check out the [Stakeholder Analysis](./🔍-Stakeholder-Analysis) page.**
