@@ -53,6 +53,10 @@ The purpose of Linguistic Analysis is to:
 - **What framing techniques are used to highlight or downplay certain aspects?**
 - **Are there rhetorical devices that reinforce specific viewpoints?**
 
+## **Resources**
+
+- [Linguistic Models for Analyzing and Detecting Biased Language](https://web.stanford.edu/~jurafsky/pubs/neutrality.pdf)
+
 ## **Related Pages**
 
 - [Critical Analysis](./🔍-Critical-Analysis)
