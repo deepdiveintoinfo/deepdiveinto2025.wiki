@@ -61,4 +61,4 @@ The purpose of Stakeholder Analysis is to:
 - [Comparative Analysis](./🔍-Comparative-Analysis)
 - [Types of Analysis](./📖-Glossary-of-Terms#types-of-analysis)
 
-**Ready to explore another type of analysis? Check out the [Accessibility Analysis](./🔍-Accessibility-Analysis) page.**
+**Ready to explore another type of analysis? Check out the [Linguistic Analysis](./🔍-Linguistic-Analysis) page.**
