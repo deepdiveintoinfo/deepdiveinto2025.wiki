@@ -5,8 +5,8 @@ This guide will help you quickly and accurately transcribe chapters from the **P
 ## 📄 **What You'll Need**  
 
 - **PDF Viewer**: Adobe Acrobat (or similar PDF reader).  
-- **ChatGPT Access**: Open ChatGPT in two tabs or windows—one for transcription and one for comparison.  
-- **Markdown Editor**: Any text editor that supports Markdown (e.g., VS Code, Typora, or even Notepad).  
+- ChatGPT Access (or [huggingfaces](https://huggingface.co/)): Open the LLM in two tabs or windows: one for transcription and one for comparison.
+- Markdown Editor: Any text editor that supports Markdown (e.g., VS Code or Notepad).
 
 ## 📥 **Step-by-Step Guide**  
 
