@@ -4,27 +4,27 @@ This glossary provides definitions and explanations of key terms related to the 
 
 ## 🧐 Types of Analysis  
 
-### **[Critical Analysis](https://www.indeed.com/career-advice/career-development/how-to-write-a-critical-analysis)**  
+### **[Critical Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Critial-Analysis)**  
 Examines the content with a focus on potential risks, assumptions, and implications.  
 - **Purpose:** To highlight areas where the proposals might impact governance, democracy, or societal norms.  
 - **Example:** "Does this proposal centralize too much power in one branch of government?"
 
-### **[Risk Analysis](https://library.fiveable.me/key-terms/public-policy-analysis/risk-assessment?utm_source=chatgpt.com)**  
+### **[Risk Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Risk-Analysis)**  
 Identifies potential risks or negative consequences of the proposals.  
 - **Purpose:** To foresee unintended consequences or vulnerabilities.  
 - **Example:** "Could this policy weaken environmental protections?"
 
-### **[Policy Analysis](https://ccnpps-ncchpp.ca/analyzing-public-policies/)**  
+### **[Policy Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Policy-Analysis)**  
 Evaluates how a policy or proposal aligns with existing laws, frameworks, or norms.  
 - **Purpose:** To assess feasibility, legality, and alignment with democratic principles.  
 - **Example:** "Would this proposal conflict with constitutional principles?"
 
-### **[Comparative Analysis](https://strathprints.strath.ac.uk/81731/1/Ferragina_Deeming_CES_2022_Methodologies_for_comparative_social_policy_analysis.pdf)**  
+### **[Comparative Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Comparative-Analysis)**  
 Compares the proposals to similar policies or governance structures in other administrations, countries, or historical contexts.  
 - **Purpose:** To understand the uniqueness or similarities of the proposals.  
 - **Example:** "How does this proposal compare to prior efforts to reform federal agencies?"
 
-### **[Accessibility Analysis](https://litinfocus.com/5-accurate-methods-for-measuring-text-readability/?utm_source=chatgpt.com)**[*](https://readabilityformulas.com/science-behind-reading-levels/)  
+### **[Accessibility Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Accessibility-Analysis)**
 Assesses the readability and accessibility of the content for a general audience.  
 - **Purpose:** To ensure the material is understandable and inclusive.  
 - **Example:** "Does this section use overly complex language that limits its accessibility?"
