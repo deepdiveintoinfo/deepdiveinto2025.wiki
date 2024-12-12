@@ -76,8 +76,8 @@ Thank you for your interest in contributing to our analysis of **Project 2025**!
 ## 📧 **Need Help?**
 
 If you have questions or need assistance:
-- Open a thread in [GitHub Discussions](https://github.com/your-repo/discussions).
-- Reach out to the maintainers via [email@example.com](mailto:email@example.com).
+- Open a thread in [GitHub Discussions](https://github.com/deepdiveintoinfo/deepdiveinto2025/discussions).
+- Reach out to the maintainers via [email@example.com](mailto:deepdiveinto2025@gmail.com).
 
 ---
 
