@@ -1,7 +1,5 @@
 This glossary provides definitions and explanations of key terms related to the analysis and breakdown of **Project 2025**. These terms help ensure consistency and clarity when discussing the project and its content.
 
----
-
 ## 🧐 Types of Analysis  
 
 ### **[Critical Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Critial-Analysis)**  
@@ -54,8 +52,6 @@ Assesses a proposal’s alignment with ethical principles like fairness, justice
 - **Purpose:** To evaluate moral dilemmas and potential ethical conflicts.  
 - **Example:** "Does this policy respect the rights and dignity of all affected individuals?"
 
----
-
 ## 🛠️ Content Stages
 
 ### 1. 📂 **Undone**
@@ -73,7 +69,6 @@ Final review to ensure the content is accurate, well-researched, and free from e
 ### 5. ✅ **Complete**
 The analysis is complete and represents our best understanding of the content.
 
----
 
 ## 🌟 Writing Guidelines  
 
