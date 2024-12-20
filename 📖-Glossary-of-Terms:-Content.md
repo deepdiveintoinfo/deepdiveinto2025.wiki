@@ -44,6 +44,16 @@ Focuses on the language, tone, and framing of the proposals.
 - **Purpose:** To identify biases, persuasive techniques, or ideological framing.  
 - **Example:** "Does the language suggest a particular bias or agenda?"
 
+### **[Impact Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Impact-Analysis)**  
+Evaluates the broader effects of policies, including intended and unintended consequences.  
+- **Purpose:** To assess social, economic, and systemic implications.  
+- **Example:** "How might this policy reshape the public education system over the next decade?"
+
+### **[Ethical Analysis](https://github.com/deepdiveinto2025/deepdiveinto2025/wiki/%F0%9F%94%8D-Ethical-Analysis)**  
+Assesses a proposal’s alignment with ethical principles like fairness, justice, and human rights.  
+- **Purpose:** To evaluate moral dilemmas and potential ethical conflicts.  
+- **Example:** "Does this policy respect the rights and dignity of all affected individuals?"
+
 ---
 
 ## 🛠️ Content Stages
@@ -54,13 +64,13 @@ If anything at all, only basic metadata or filler is available for the piece of 
 ### 2. 🖋️ **Transcription**  
 The chapter, section, or piece of content being digitized from its [pdf](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) equivalent.  
 
-### 2. 🧠 **Analysis**  
+### 3. 🧠 **Analysis**  
 Detailed examination of the content using the methods above.  
 
-### 3. 🔍 **Verification**  
+### 4. 🔍 **Verification**  
 Final review to ensure the content is accurate, well-researched, and free from errors or bias.
 
-### 4. ✅ **Complete**
+### 5. ✅ **Complete**
 The analysis is complete and represents our best understanding of the content.
 
 ---
@@ -74,4 +84,4 @@ The analysis is complete and represents our best understanding of the content.
 ---
 
 Feel free to suggest additional terms or types of analysis to include here.  
-**Let’s keep this a living document to grow with our understanding of the project!**  
+**Let’s keep this a living document to grow with our understanding of the project!**
