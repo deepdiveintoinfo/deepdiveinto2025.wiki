@@ -10,8 +10,8 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 - Add basic information, such as metadata, titles, or placeholder summaries.
 - Suggest priorities for transcription or analysis.
 
-## 🖋️ **2. Transcription**
-- **Definition**: The content has been digitized from the original [Project 2025 PDF](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) but has not yet been analyzed.
+## 🖋️ **2. Transcribing**
+- **Definition**: The is being digitized from the original [Project 2025 PDF](https://static.project2025.org/2025_MandateForLeadership_FULL.pdf) and has not yet been clarified.
 - **Purpose**: To make the content accessible for review and collaboration.
 - **Examples**:  
   - A chapter’s text has been copied verbatim but needs context and critical examination.
@@ -19,6 +19,18 @@ This page explains the lifecycle of content in our **Project 2025** analysis. Ea
 ### 🔧 **How You Can Contribute**  
 - Review the transcription for accuracy.
 - Flag unclear or incomplete sections for further refinement.
+
+## ✨ **3. Clarifying**
+- **Definition**: The content has been digitized from its original source but needs clarification.
+- **Purpose**: To make the content accessible for analysis collaboration.
+- **Examples**:  
+  - A chapter’s text has been copied verbatim but needs context and critical examination.
+
+### 🔧 **How You Can Contribute**  
+- Review the transcription for accuracy.
+- Generate a simplified version of the content.
+- Flag unclear or incomplete sections for further refinement.
+
 
 ## 🧠 **3. Analysis**
 - **Definition**: The content has undergone a detailed examination using methods from the [Types of Analysis](./Glossary-of-Terms#types-of-analysis).  
