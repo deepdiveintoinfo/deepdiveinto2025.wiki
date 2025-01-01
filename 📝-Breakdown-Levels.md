@@ -68,9 +68,9 @@ This page explains the different ways we summarize the content of **Project 2025
   - **Clear**: Thorough and explanatory, targeted at an informed audience.  
   - **Original**: Full, unaltered text for in-depth reading.  
 - **Example** (*Chapter 1 - The White House Office*):  
-  - **Basic**: "The chapter explains changes to make the White House run faster, but some worry this could cause problems by limiting other voices."  
-  - **Simple**: "This chapter suggests making the White House more efficient by focusing on loyalty to the President. Critics argue it reduces fairness and different opinions."  
-  - **Clear**: "The chapter proposes consolidating power in the White House for faster decision-making. While this ensures alignment with the President, it may weaken accountability and marginalize dissenting voices."  
+  - **Basic**: Refer to the [basic chapter text](https://project2025.deepdiveinto.info/#/project2025/taking-the-reins-of-government/white-house-office?tabKey=pdf).  
+  - **Simple**: Refer to the [simple chapter text](https://project2025.deepdiveinto.info/#/project2025/taking-the-reins-of-government/white-house-office?tabKey=pdf).  
+  - **Clear**: Refer to the [clear chapter text](https://project2025.deepdiveinto.info/#/project2025/taking-the-reins-of-government/white-house-office?tabKey=pdf).  
   - **Original**: Refer to the [full chapter text](https://project2025.deepdiveinto.info/#/project2025/taking-the-reins-of-government/white-house-office?tabKey=pdf).
 
 ---
