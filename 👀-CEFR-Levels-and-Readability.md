@@ -11,7 +11,7 @@ When considering readability, the CEFR levels can help determine the complexity 
 | **A2**    | Elementary              | Short texts with familiar topics and vocabulary.           | **Basic**      |
 | **B1**    | Intermediate            | Clear, straightforward text with everyday vocabulary.      | **Simple**       |
 | **B2**    | Upper-Intermediate      | Detailed text with more abstract topics; slightly more advanced vocabulary. | **Clear**     |
-| **C1**    | Advanced                | Structured, nuanced text with specialized vocabulary.       | **Detailed** |
+| **C1**    | Advanced                | Structured, nuanced text with specialized vocabulary.       | **Original** |
 
 ## Readability in Context: Project 2025
 
